@@ -13,7 +13,7 @@
 4. [Слой адаптеров](https://github.com/The-All-Knowing/Allocation/wiki/%D0%A1%D0%BB%D0%BE%D0%B9-%D0%B0%D0%B4%D0%B0%D0%BF%D1%82%D0%B5%D1%80%D0%BE%D0%B2)
 
 ### Отдельные разделы:
-[Паттерны](https://github.com/The-All-Knowing/Allocation/wiki/%D0%9F%D0%B0%D1%82%D1%82%D0%B5%D1%80%D0%BD%D1%8B)
-[Сравнение реализации на Python и C++](https://github.com/The-All-Knowing/Allocation/wiki/%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Python-%D0%B8-C++)
+- [Паттерны](https://github.com/The-All-Knowing/Allocation/wiki/%D0%9F%D0%B0%D1%82%D1%82%D0%B5%D1%80%D0%BD%D1%8B)
+- [Сравнение реализации на Python и C++](https://github.com/The-All-Knowing/Allocation/wiki/%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Python-%D0%B8-C++)
 
 Примеры кода в статьях описаны на C++. При необходимости приводятся фрагменты на Python для сравнения с исходной книгой.
