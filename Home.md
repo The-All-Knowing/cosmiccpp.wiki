@@ -5,7 +5,7 @@
 
 ### Рекомендуемый порядок чтения:
 1. [Доменный слой](https://github.com/The-All-Knowing/Allocation/wiki/Доменный-слой)
-2. [гексагональная архитектура. Описание портов. Описание абстракций.](https://github.com/The-All-Knowing/Allocation/wiki/Доменный-слой)
+2. [Гексагональная архитектура. Описание портов и абстракций.](https://github.com/The-All-Knowing/Allocation/wiki/Доменный-слой)
 3. [Сервисный слой](https://github.com/The-All-Knowing/Allocation/wiki/Сервисный-слой)
 4. [Слой адаптеров](https://github.com/The-All-Knowing/Allocation/wiki/Слой-адаптеров)
 2. [Точки входа](https://github.com/The-All-Knowing/Allocation/wiki/Точки-входа) в приложение (REST, Redis)
