@@ -16,7 +16,7 @@
 
 ### Рекомендуемый порядок чтения:
 1. [Доменный слой](https://github.com/The-All-Knowing/Allocation/wiki/Доменный-слой)  
-2. [Гексагональная архитектура](https://github.com/The-All-Knowing/Allocation/wiki/Гексагональная-архитектура.-Описание-портов-и-абстракций.)  
+2. [Гексагональная архитектура](https://github.com/The-All-Knowing/Allocation/wiki/Гексагональная-архитектура)  
 3. [Описание портов и абстракций](JJ)  
 4. [Точки входа](https://github.com/The-All-Knowing/Allocation/wiki/Точки-входа)  
 5. [Сервисный слой](https://github.com/The-All-Knowing/Allocation/wiki/Сервисный-слой)  
