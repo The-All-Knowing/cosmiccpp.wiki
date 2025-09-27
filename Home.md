@@ -44,7 +44,7 @@
 
 1. [Гексагональная архитектура](https://github.com/The-All-Knowing/Allocation/wiki/Гексагональная-архитектура)
 2. [Доменный слой](https://github.com/The-All-Knowing/Allocation/wiki/Доменный-слой)
-3. [Описание портов и абстракций](https://github.com/The-All-Knowing/Allocation/wiki/Описание-портов-и-абстракций)
+3. [Описание портов](https://github.com/The-All-Knowing/Allocation/wiki/Описание-портов)
 4. [Точки входа](https://github.com/The-All-Knowing/Allocation/wiki/Точки-входа)
 5. [Сервисный слой](https://github.com/The-All-Knowing/Allocation/wiki/Сервисный-слой)
 6. [Слой адаптеров](https://github.com/The-All-Knowing/Allocation/wiki/Слой-адаптеров)
