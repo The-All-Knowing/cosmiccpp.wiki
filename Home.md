@@ -48,7 +48,7 @@
 4. [Точки входа](https://github.com/The-All-Knowing/Allocation/wiki/Точки-входа)
 5. [Сервисный слой](https://github.com/The-All-Knowing/Allocation/wiki/Сервисный-слой)
 6. [Слой адаптеров](https://github.com/The-All-Knowing/Allocation/wiki/Слой-адаптеров)
-7. [Тестирование и методология TDD](https://github.com/The-All-Knowing/Allocation/wiki/Тестирование-и-методология-TDD)
+7. [Тестирование. Методология TDD](https://github.com/The-All-Knowing/Allocation/wiki/Тестирование.-Методология-TDD)
 
 ## Список литературы
 
