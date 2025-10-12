@@ -18,7 +18,7 @@
 
 ## Структура проекта
 
-![компоненты-системы](https://github.com/user-attachments/assets/559c2ec6-d4dd-4e4e-9b5a-19c3a8ef79e1)
+![компоненты-системы](https://habrastorage.org/webt/t3/0q/xu/t30qxu8kckh2bvw_p97y-n_dgxk.jpeg)
 
 Используемые термины и директории:
 
